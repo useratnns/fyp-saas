@@ -2,7 +2,7 @@
 
 Open source web app that saves you weeks of work when building your own SaaS product.
 
-- The boilerplate comes with many basic SaaS features (see [Features](https://github.com/async-labs/saas#features) below) so that you can focus on features that differentiate your product.
+- The boilerplate comes with many basic SaaS features (see [Features](https://github.com/useratnns/saas#features) below) so that you can focus on features that differentiate your product.
 - We've used this boilerplate to launch our own SaaS businesses:
   - [Async](https://async-await.com) - communication tool for small teams of software developers
   - [Builder Book](https://builderbook.org) - books and custom saas boilerplate
@@ -113,7 +113,7 @@ Open source web app that saves you weeks of work when building your own SaaS pro
   Important: The above environmental variables are available on the server only. You should add your `.env` file to `.gitignore` inside the `api` folder so that your secret keys are not stored on a remote Github repo.
 
   - To get `MONGO_URL`, we recommend you run `yarn stage:db` to spawn a database locally or a [free MongoDB at mLab](https://docs.mlab.com/).
-  - Specify your own name and secret keys for Express session: [SESSION_NAME](https://github.com/expressjs/session#name) and [SESSION_SECRET](https://github.com/expressjs/session#express)
+  - Specify your own name and secret keys for Express session: [SESSION_NAME](https://github.com/useratnns/session#name) and [SESSION_SECRET](https://github.com/useratnns/session#express)
   - Get `GOOGLE_CLIENTID` and `GOOGLE_CLIENTSECRET` by following the [official OAuth tutorial](https://developers.google.com/identity/sign-in/web/sign-in#before_you_begin). <br/>
     Important: For Google OAuth app, callback URL is: http://localhost:8000/oauth2callback <br/>
     Important: You have to enable Google+ API in your Google Cloud Platform account.
@@ -179,7 +179,7 @@ Open source web app that saves you weeks of work when building your own SaaS pro
 
 If you're not DB ready when starting the boilerplate, you can now spawn a mongo docker container with yarn stage:db on the root of the project that will configure a default database and users.
 
-The [compose file](https://github.com/async-labs/saas/blob/master/docker-compose.yml) is configured to stage the db with default values, but you can override them with a new root .env file (more details below) containing the expected variables to launch a [mongo docker image](https://hub.docker.com/_/mongo/), and `mongo-express`. My recommended stage settings are:
+The [compose file](https://github.com/useratnns/saas/blob/master/docker-compose.yml) is configured to stage the db with default values, but you can override them with a new root .env file (more details below) containing the expected variables to launch a [mongo docker image](https://hub.docker.com/_/mongo/), and `mongo-express`. My recommended stage settings are:
 
 ```
 MONGO_INITDB_ROOT_USERNAME=root
@@ -196,7 +196,7 @@ ME_CONFIG_MONGODB_ADMINPASSWORD=supersecret
 
 Once it starts you need to have `MONGO_URL=mongodb://saas:secret@localhost:27017/saas` connection string on your api/.env because the container exposes port 27017 to consume under localhost instead of being on the same network.
 
-Please note the [docker-compose.yml](https://github.com/async-labs/saas/blob/master/docker-compose.yml) configuration includes a volume for `saas-mongo` that persists data to your local path `/tmp/saas-db` across container restarts.
+Please note the [docker-compose.yml](https://github.com/useratnns/saas/blob/master/docker-compose.yml) configuration includes a volume for `saas-mongo` that persists data to your local path `/tmp/saas-db` across container restarts.
 
 ## Stage apps locally with Docker
 
@@ -271,25 +271,25 @@ ME_CONFIG_MONGODB_ADMINPASSWORD=supersecret
 
 To deploy the two apps (`api` and `app`), you can follow these instructions to deploy each app individually to Heroku:
 
-https://github.com/builderbook/builderbook/blob/master/README.md#deploy-to-heroku
+https://github.com/useratnns/builderbook/blob/master/README.md#deploy-to-heroku
 
 You are welcome to deploy to any cloud provider. Eventually, we will publish a tutorial for AWS Elastic Beanstalk.
 
 ## Built with
 
-- [React](https://github.com/facebook/react)
-- [Material-UI](https://github.com/mui-org/material-ui)
-- [Next](https://github.com/zeit/next.js)
-- [MobX](https://github.com/mobxjs/mobx)
-- [Express](https://github.com/expressjs/express)
-- [Mongoose](https://github.com/Automattic/mongoose)
-- [MongoDB](https://github.com/mongodb/mongo)
-- [Typescript](https://github.com/Microsoft/TypeScript)
+- [React](https://github.com/useratnns/react)
+- [Material-UI](https://github.com/useratnns/material-ui)
+- [Next](https://github.com/useratnns/next.js)
+- [MobX](https://github.com/useratnns/mobx)
+- [Express](https://github.com/useratnns/express)
+- [Mongoose](https://github.com/useratnns/mongoose)
+- [MongoDB](https://github.com/useratnns/mongo)
+- [Typescript](https://github.com/useratnns/TypeScript)
 - [Docker CE](https://docs.docker.com/install/)
 
 For more detail, check `package.json` files in both `app` and `api` folders and project's root.
 
-To customize styles, check [this guide](https://github.com/builderbook/builderbook#add-your-own-styles).
+To customize styles, check [this guide](https://github.com/useratnns/builderbook#add-your-own-styles).
 
 ## Screenshots
 
@@ -333,12 +333,12 @@ Check out projects built with the code in this open source app. Feel free to add
 
 - [Async](https://async-await.com/): asynchronous communication for small teams of software engineers.
 - [Retaino](https://retaino.com) by [Earl Lee](https://github.com/useratnns) : Save, annotate, review, and share great web content. Receive smart email digests to retain key information.
-- [Builder Book](https://github.com/builderbook/builderbook): Open source web app to publish documentation or books. Built with React, Material-UI, Next, Express, Mongoose, MongoDB.
-- [Harbor](https://github.com/builderbook/harbor): Open source web app that allows anyone with a Gmail account to automatically charge for advice sent via email.
+- [Builder Book](https://github.com/useratnns/builderbook): Open source web app to publish documentation or books. Built with React, Material-UI, Next, Express, Mongoose, MongoDB.
+- [Harbor](https://github.com/useratnns/harbor): Open source web app that allows anyone with a Gmail account to automatically charge for advice sent via email.
 
 ## Contributing
 
-If you'd like to contribute, check our [todo list](https://github.com/async-labs/saas/issues/14) for features you can discuss and add. To report a bug, create an [issue](https://github.com/async-labs/saas/issues/new).
+If you'd like to contribute, check our [todo list](https://github.com/useratnns/saas/issues/14) for features you can discuss and add. To report a bug, create an [issue](https://github.com/useratnns/saas/issues/new).
 
 Want to support this project? Sign up at [async](https://async-await.com) and/or buy our [book](https://builderbook.org/book), which teaches you how to build this project from scratch (currently available for [pre-order](https://builderbook.org/books/saas-boilerplate/introduction-project-structure) at 50% off).
 
@@ -354,7 +354,7 @@ If you want to hire us to customize or build features on top of our SaaS boilerp
 
 ## License
 
-All code in this repository is provided under the [MIT License](https://github.com/async-labs/saas/blob/master/LICENSE.md).
+All code in this repository is provided under the [MIT License](https://github.com/useratnns/saas/blob/master/LICENSE.md).
 
 ## Project structure
 
